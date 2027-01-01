@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Teamchat（非官方台灣繁體中文版）</title>
+  <meta name="description" content="非官方台灣繁體中文團隊訊息工具：工作區、頻道、討論串、私訊、反應、提及與附件。建於 Puter 之上。" />
+  <link rel="canonical" href="https://teamchat.puter.com/" />
+  <meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Teamchat" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/x-icon" href="./favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    (() => {
+      try {
+        const t = localStorage.getItem('teamchat:theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch {}
+    })();
+  </script>
+  <script src="https://js.puter.com/v2/" defer></script>
+
+  <script type="module" crossorigin src="./assets/index-DfBQ_jMS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-De5-de6-.css">
+</head>
+<body>
+  <noscript>請啟用 JavaScript 以使用 Teamchat。</noscript>
+  <div id="app" class="app">
+    <div class="boot-splash" id="boot-splash" aria-hidden="true">
+      <img class="boot-mark" src="./icons/icon-192.png" width="56" height="56" alt="" />
+    </div>
+  </div>
+  <footer style="position:fixed;bottom:0;left:0;right:0;z-index:9999;background:rgba(20,20,20,.85);color:#fff;font-size:12px;padding:4px 10px;text-align:center;pointer-events:none">非官方台灣繁體中文版 · MIT · 與 Puter Technologies Inc. 無隸屬</footer>
+</body>
+</html>
